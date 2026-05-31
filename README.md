@@ -11,5 +11,5 @@ python app.py
 ## Docker
 ```bash
 docker build -t azure-ai-app .
-docker run -p 8080:8080 azure-ai-app
+docker run -p 8081:8080 azure-ai-app
 ```
